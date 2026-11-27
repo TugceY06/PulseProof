@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+.env
+reports/
+*.log
+# Do not commit raw videos, facial imagery, or licensed benchmark datasets.
+*.mp4
+*.mov
+*.avi
+*.m4v
+*.mkv
+# Only commit dataset manifests when they have been checked for private info.
+data/private/

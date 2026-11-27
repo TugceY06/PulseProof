@@ -1,0 +1,3 @@
+video_path,label,subject_id,source_video_id,source_dataset,manipulation_family,split,license,codec,notes
+/path/to/real_video.mp4,real,person_001,original_001,example_dataset,none,train,VERIFY_LICENSE,h264,replace sample data before running
+/path/to/fake_video.mp4,fake,person_002,original_002,example_dataset,face_swap,test,VERIFY_LICENSE,h264,replace sample data before running
